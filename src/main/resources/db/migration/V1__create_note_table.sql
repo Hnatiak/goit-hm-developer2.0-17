@@ -1,0 +1,5 @@
+CREATE TABLE note (
+    id BIGINT NOT NULL PRIMARY KEY,
+    content VARCHAR(255),
+    title VARCHAR(255)
+);
